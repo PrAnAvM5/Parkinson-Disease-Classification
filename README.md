@@ -74,3 +74,28 @@ Run the notebooks top to bottom, in this order (or `bash run_all.sh`):
 - Work on your own branch (`git checkout -b <name>/<topic>`) and edit only your own files.
 - Commit, push, open a pull request to `main`; a teammate has a quick look.
 - Mention changes to `src/` in the group chat, since everyone imports it.
+
+FIS sources:
+MotorSymptomCount:
+1) https://pubmed.ncbi.nlm.nih.gov/26474316/
+   Parkinsonism = bradykinesia plus rest tremor or rigidity.
+2) https://pmc.ncbi.nlm.nih.gov/articles/instance/1014720/pdf/jnnpsyc00488-0011.pdf
+   PD = Bradikinesia +atleast one of (muscle rigidity, rest tremor, postural instability)
+
+UPDRS:
+1) https://clinicaltrials.gov/study/NCT03848455
+   The UPDRS is the most common PD rating scale.
+2) https://pmc.ncbi.nlm.nih.gov/articles/PMC2897716/
+   0–50 mild, 51–100 moderate, 101–199 severe.
+
+MoCA:
+1) https://pubmed.ncbi.nlm.nih.gov/15817019/
+   Cut-off 26; ≥ 26 is normal.
+2) https://pubmed.ncbi.nlm.nih.gov/21060094/
+   Validates the MoCA in PD.
+
+FunctionalAssessment:
+1) Dataset attribute description (Canvas- AML Assignment2 pdf): "Functional assessment score [0–10] — lower scores indicate greater impairment."
+2) https://pmc.ncbi.nlm.nih.gov/articles/PMC3977346/
+   PD involves functional decline.
+
