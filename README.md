@@ -75,7 +75,7 @@ Run the notebooks top to bottom, in this order (or `bash run_all.sh`):
 - Commit, push, open a pull request to `main`; a teammate has a quick look.
 - Mention changes to `src/` in the group chat, since everyone imports it.
 
-FIS sources:
+# FIS sources:
 MotorSymptomCount:
 1) https://pubmed.ncbi.nlm.nih.gov/26474316/
    Parkinsonism = bradykinesia plus rest tremor or rigidity.
