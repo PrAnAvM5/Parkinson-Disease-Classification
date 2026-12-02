@@ -94,8 +94,9 @@ MoCA:
 2) https://pubmed.ncbi.nlm.nih.gov/21060094/
    Validates the MoCA in PD.
 
-FunctionalAssessment:
+FunctionalAssessment(values from 0-10):
 1) Dataset attribute description (Canvas- AML Assignment2 pdf): "Functional assessment score [0–10] — lower scores indicate greater impairment."
-2) https://pmc.ncbi.nlm.nih.gov/articles/PMC3977346/
+   threshold - 5 (midpoint) 
+3) https://pmc.ncbi.nlm.nih.gov/articles/PMC3977346/
    PD involves functional decline.
 
