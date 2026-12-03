@@ -86,7 +86,7 @@ UPDRS:
 1) https://clinicaltrials.gov/study/NCT03848455
    The UPDRS is the most common PD rating scale.
 2) https://pmc.ncbi.nlm.nih.gov/articles/PMC2897716/
-   0–50 mild, 51–100 moderate, 101–199 severe.
+   There are multiple subscales
 
 MoCA:
 1) https://pubmed.ncbi.nlm.nih.gov/15817019/
