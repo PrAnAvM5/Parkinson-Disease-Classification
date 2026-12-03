@@ -83,9 +83,7 @@ MotorSymptomCount:
    PD = Bradikinesia +atleast one of (muscle rigidity, rest tremor, postural instability)
 
 UPDRS:
-1) https://clinicaltrials.gov/study/NCT03848455
-   The UPDRS is the most common PD rating scale.
-2) https://pmc.ncbi.nlm.nih.gov/articles/PMC2897716/
+1) https://pmc.ncbi.nlm.nih.gov/articles/PMC2897716/
    There are multiple subscales
 
 MoCA:
