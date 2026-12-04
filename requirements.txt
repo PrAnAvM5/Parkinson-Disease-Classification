@@ -3,6 +3,7 @@ pandas>=2.1
 scikit-learn>=1.4
 scipy>=1.11
 scikit-fuzzy>=0.5
+networkx>=3.0
 matplotlib>=3.8
 seaborn>=0.13
 joblib>=1.3

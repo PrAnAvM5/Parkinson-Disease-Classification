@@ -28,9 +28,9 @@ Run the notebooks top to bottom, in this order (or `bash run_all.sh`):
 | 02 | `02_data_preparation` | Charlotte | train set | decisions in `src/preprocessing.py`, `results/figures/eda/` |
 | 03a | `03a_model_svm` | Pranav | train set | `results/tuning/svm_configs.csv`, `results/scores/svm_oof.csv`, `results/models/svm.joblib`, `results/figures/models/svm_*.png` |
 | 03b | `03b_model_mlp` | Pranav | train set, `svm_oof.csv` (for comparison) | `results/tuning/mlp_configs.csv`, `results/scores/mlp_oof.csv`, `results/models/mlp.joblib`, `results/figures/models/mlp_*.png` |
-| 03c | `03c_model_fis` | Renske | train set | `results/scores/fis_oof.csv`, `results/models/fis.json` |
-| 04 | `04_evaluation` | Hime, Marc | all `*_oof.csv`, models, **test set (once)** | `results/thresholds.json`, `results/test_metrics.csv` |
-| 05 | `05_decision_support` | Hime, Marc | `results/test_metrics.csv` | `results/figures/decision/` |
+| 03c | `03c_model_fis` | Renske | train set | `results/scores/fis_oof.csv`, `results/models/fis.json`, `results/figures/models/fis_threshold_analysis.png` |
+| 04 | `04_evaluation` | Pranav | all `*_oof.csv`, models, **test set (once)** | `results/thresholds.json`, `results/oof_metrics.csv`, `results/test_metrics.csv`, `results/scores/test_scores.csv`, `results/figures/evaluation/` |
+| 05 | `05_decision_support` | Pranav | `results/test_metrics.csv`, `results/scores/test_scores.csv`, test inputs (only to explain the FIS output) | `results/figures/decision/` |
 
 03a, 03b and 03c can run in any order, except that 03b reads `svm_oof.csv` for its SVM comparison (run 03a first).
 
@@ -44,6 +44,7 @@ Run the notebooks top to bottom, in this order (or `bash run_all.sh`):
   - `validation.py`: shared CV folds, OOF scores, F2 threshold, metrics (`get_cv()`, `oof_scores()`, `save_oof()`, `best_f2_threshold()`, `classification_metrics()`)
   - `fis.py`: the fuzzy inference system
 - `notebooks/`: one notebook per step, one owner each (the workbench).
+  - `notebooks/archive/`: earlier FIS versions that did not make it into the final model (v1 risk-factor inputs, v2 first rule base). They run on the training data only, save nothing to `results/` and are not part of `run_all.sh`.
 - `results/`: everything the notebooks produce (the hand-offs).
 
 ## Agreed file formats
