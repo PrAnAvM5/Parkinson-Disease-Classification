@@ -1,0 +1,114 @@
+{
+  "universes": {
+    "MotorSymptomCount": [
+      0,
+      4
+    ],
+    "UPDRS": [
+      0,
+      199
+    ],
+    "MoCA": [
+      0,
+      30
+    ],
+    "FunctionalAssessment": [
+      0,
+      10
+    ]
+  },
+  "memberships": {
+    "MotorSymptomCount": {
+      "None": [
+        -1,
+        0,
+        0,
+        1
+      ],
+      "One": [
+        0,
+        1,
+        1,
+        2
+      ],
+      "Several": [
+        1,
+        2,
+        4,
+        5
+      ]
+    },
+    "UPDRS": {
+      "Not_elevated": [
+        0,
+        0,
+        40,
+        60
+      ],
+      "Elevated": [
+        40,
+        60,
+        199,
+        199
+      ]
+    },
+    "MoCA": {
+      "Impaired": [
+        0,
+        0,
+        24,
+        27
+      ],
+      "Normal": [
+        24,
+        27,
+        30,
+        30
+      ]
+    },
+    "FunctionalAssessment": {
+      "Impaired": [
+        0,
+        0,
+        4.5,
+        5.5
+      ],
+      "Normal": [
+        4.5,
+        5.5,
+        10,
+        10
+      ]
+    }
+  },
+  "output": {
+    "Low": [
+      0,
+      0,
+      0.15,
+      0.5
+    ],
+    "High": [
+      0.3,
+      0.6,
+      0.75,
+      0.9
+    ],
+    "Very_high": [
+      0.75,
+      0.9,
+      1,
+      1
+    ]
+  },
+  "rules": [
+    "R1: IF no motor signs AND NOT all three assessments concerning THEN risk is Low",
+    "R2: IF no motor signs AND all three assessments concerning THEN risk is High",
+    "R3: IF one motor sign AND at most one assessment concerning THEN risk is Low",
+    "R4: IF one motor sign AND exactly two assessments concerning THEN risk is High",
+    "R5: IF one motor sign AND all three assessments concerning THEN risk is Very_high",
+    "R6: IF several motor signs AND at most one assessment concerning THEN risk is High",
+    "R7: IF several motor signs AND at least two assessments concerning THEN risk is Very_high"
+  ],
+  "inference": "Mamdani: AND=min, OR=max, NOT=1-mu, centroid defuzzification"
+}
